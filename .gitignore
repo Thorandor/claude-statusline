@@ -1,0 +1,6 @@
+# OS cruft
+.DS_Store
+Thumbs.db
+
+# Local usage cache (normally lives in ~/.claude; ignore if run from here)
+.usage-cache.json

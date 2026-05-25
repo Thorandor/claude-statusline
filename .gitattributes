@@ -1,0 +1,4 @@
+# Keep LF line endings everywhere. Shell scripts with CRLF break on
+# Linux/macOS and can inject stray carriage returns under git-bash.
+* text=auto eol=lf
+*.png binary
